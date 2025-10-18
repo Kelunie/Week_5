@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Census</string>
+    <string name="ErrorMsgAdd">Failed to add information.</string>
+    <string name="ErrorMsgUpdate">Failed to update the information.</string>
+    <string name="ErrorMsgRemove">Failed to remove the information.</string>
+    <string name="ErrorMsgGetAll">Failed to load data list.</string>
+    <string name="ErrorMsgGetById">Failed to get the specific data.</string>
+    <string name="MsgDataNoFound">Data not found.</string>
+</resources>
